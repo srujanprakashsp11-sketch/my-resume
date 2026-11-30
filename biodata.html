@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srujan Prakash | Bio-Data</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Srujan Prakash</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html" class="active">Bio-Data</a></li>
+      </ul>
+      <button id="theme-toggle" class="btn-outline">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Personal Bio-Data</h1>
+      <button id="print-btn" class="btn-primary no-print">Print Bio-Data</button>
+    </div>
+
+    <section class="card fade-in">
+      <h2>Personal Information</h2>
+      <table class="biodata-table">
+        <tbody>
+          <tr>
+            <th>Full Name</th>
+            <td>Srujan Prakash</td>
+          </tr>
+          <tr>
+            <th>Date of Birth</th>
+            <td>11 November 2006</td>
+          </tr>
+          <tr>
+            <th>Gender</th>
+            <td>Male</td>
+          </tr>
+          <tr>
+            <th>Nationality</th>
+            <td>Indian</td>
+          </tr>
+          <tr>
+            <th>Languages Known</th>
+            <td>English, Kannada, Hindi</td>
+          </tr>
+          <tr>
+            <th>Marital Status</th>
+            <td>Single</td>
+          </tr>
+          <tr>
+            <th>Current Address</th>
+            <td>Bengaluru, Karnataka, India</td>
+          </tr>
+          <tr>
+            <th>Email Address</th>
+            <td>srujan.prakash@example.com</td>
+          </tr>
+          <tr>
+            <th>Contact Number</th>
+            <td>+91-XXXXXXXXXX</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card fade-in">
+      <h2>Hobbies &amp; Interests</h2>
+      <ul class="bullet-list">
+        <li>Electronics prototyping and microcontroller tinkering</li>
+        <li>Exploring travel destinations and heritage sites across Karnataka</li>
+        <li>Following cricket and sports analytics</li>
+        <li>Building practical software and computer vision utilities</li>
+      </ul>
+    </section>
+
+    <section class="card fade-in">
+      <h2>Declaration</h2>
+      <p>
+        I hereby declare that all the information furnished above is true and accurate to the best of my knowledge and belief.
+      </p>
+      <div class="signature-row">
+        <div>
+          <p><strong>Place:</strong> Bengaluru</p>
+          <p><strong>Date:</strong> <span id="today-date"></span></p>
+        </div>
+        <div class="signature-box">
+          <p><strong>Signature</strong></p>
+          <p><em>Srujan Prakash</em></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Srujan Prakash. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
