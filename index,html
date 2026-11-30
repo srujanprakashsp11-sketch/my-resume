@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srujan Prakash | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Srujan Prakash</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+      </ul>
+      <button id="theme-toggle" class="btn-outline" title="Toggle Dark Mode">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card fade-in">
+      <h1>Hello, I'm Srujan Prakash</h1>
+      <p class="subtitle">Electronics &amp; Communication Engineering Student | Embedded Systems &amp; Python Developer</p>
+      <p class="intro">
+        Passionate about bridging hardware and software—building real-time computer vision applications,
+        microcontroller-based systems, and clean web interfaces.
+      </p>
+      <div class="hero-actions">
+        <a href="resume.html" class="btn-primary">View Resume</a>
+        <a href="biodata.html" class="btn-secondary">View Bio-Data</a>
+      </div>
+    </section>
+
+    <section class="highlights grid-3 fade-in">
+      <article class="card">
+        <h3>Hardware &amp; Embedded</h3>
+        <p>Hands-on experience with Arduino Uno, I2C LCD interfaces, breadboard prototyping, and serial communication.</p>
+      </article>
+      <article class="card">
+        <h3>Computer Vision</h3>
+        <p>Building real-time detection pipelines using Python, OpenCV, Dlib facial landmarks, and NumPy.</p>
+      </article>
+      <article class="card">
+        <h3>Web Technologies</h3>
+        <p>Designing responsive multi-page websites using semantic HTML5, CSS3, JavaScript, and jQuery.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Srujan Prakash. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
