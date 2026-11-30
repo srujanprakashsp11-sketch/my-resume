@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srujan Prakash | Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Srujan Prakash</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+      </ul>
+      <button id="theme-toggle" class="btn-outline">Dark Mode</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <div>
+        <h1>Resume</h1>
+        <p class="contact-bar">
+          Bengaluru, Karnataka &bull; srujan.prakash@example.com &bull; +91-XXXXXXXXXX &bull; github.com/srujanprakash
+        </p>
+      </div>
+      <button id="print-btn" class="btn-primary no-print">Print / Save PDF</button>
+    </div>
+
+    <section class="card fade-in">
+      <h2>Career Objective</h2>
+      <p>
+        Motivated Electronics and Communication Engineering undergraduate seeking an entry-level role or internship
+        in embedded systems, software development, or computer vision to apply problem-solving skills and build
+        reliable real-world engineering solutions.
+      </p>
+    </section>
+
+    <section class="card fade-in">
+      <h2>Education</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Score / CGPA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.E. in Electronics &amp; Communication</td>
+            <td>Your Engineering College, Bengaluru</td>
+            <td>2024 – 2028</td>
+            <td>8.8 CGPA</td>
+          </tr>
+          <tr>
+            <td>Pre-University (PUC / 12th)</td>
+            <td>Your PU College, Karnataka</td>
+            <td>2022 – 2024</td>
+            <td>94%</td>
+          </tr>
+          <tr>
+            <td>SSLC (10th Standard)</td>
+            <td>Your High School, Karnataka</td>
+            <td>2022</td>
+            <td>95%</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card fade-in">
+      <div class="section-header-inline">
+        <h2>Technical Skills</h2>
+        <div class="filter-buttons no-print">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="software">Software</button>
+          <button class="filter-btn" data-filter="hardware">Hardware</button>
+        </div>
+      </div>
+      <ul class="skill-tags">
+        <li data-category="software">Python</li>
+        <li data-category="software">OpenCV &amp; Dlib</li>
+        <li data-category="software">NumPy</li>
+        <li data-category="software">HTML5 / CSS3</li>
+        <li data-category="software">JavaScript &amp; jQuery</li>
+        <li data-category="hardware">Arduino Uno</li>
+        <li data-category="hardware">I2C LCD Interfacing</li>
+        <li data-category="hardware">Serial Communication</li>
+        <li data-category="hardware">Circuit Prototyping</li>
+      </ul>
+    </section>
+
+    <section class="card fade-in">
+      <h2>Projects</h2>
+      <article class="project-item">
+        <div class="project-header">
+          <h3>Driver Drowsiness Detection System</h3>
+          <button class="toggle-details btn-small no-print">Hide Details</button>
+        </div>
+        <p class="tech-stack"><strong>Tech Stack:</strong> Python, OpenCV, Dlib, NumPy, Arduino Uno, I2C 16x2 LCD, Piezo Buzzer</p>
+        <ul class="project-details">
+          <li>Developed a real-time fatigue monitoring system using Dlib's 68-point facial landmark detector to calculate Eye Aspect Ratio (EAR).</li>
+          <li>Integrated Python with an Arduino Uno over serial communication to trigger hardware alerts via a piezo buzzer and display warnings on an I2C LCD.</li>
+        </ul>
+      </article>
+
+      <article class="project-item">
+        <div class="project-header">
+          <h3>Piezoelectric Energy Harvesting Concept</h3>
+          <button class="toggle-details btn-small no-print">Hide Details</button>
+        </div>
+        <p class="tech-stack"><strong>Domain:</strong> Renewable Energy &amp; Electronics</p>
+        <ul class="project-details">
+          <li>Designed a conceptual framework for footstep-based power generation using piezoelectric transducer tiles for high-footfall public spaces.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Srujan Prakash. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
